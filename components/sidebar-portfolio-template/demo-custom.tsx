@@ -13,7 +13,7 @@ export default function DemoCustom() {
       city="Pune / Loni Kalbhor"
       timeZone="Asia/Kolkata"
       available={true}
-      headline="AI, Data & Full-Stack Builder"
+      headline="AI, Data & Full-Stack Developer"
       tagline="B.Tech CSE student at MIT ADT University building practical RAG systems, React/Supabase web apps, and telemetry tools."
       details={[
         { icon: "pin", label: "Pune / Loni Kalbhor, India" },
